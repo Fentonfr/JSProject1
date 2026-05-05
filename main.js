@@ -23,8 +23,8 @@ const students = [
 ];
 
 const mathStudent = students.filter(function(students){
-    return students.subject == 'Math';//Notice how, if we dont add a capital m to Math, then it would work. Since im still a beggineer,
-    // I'll go ahead and fix that on my next project! 
+    return students.subject == 'Math';//Notice how, if we dont add a capital m to Math, then it wont work. 
+    // Since im still a beggineer, I'll go ahead and fix that on my next project! 
 });
 console.log(mathStudent);
 
